@@ -23,8 +23,20 @@ git clone https://github.com/3stoneBrother/code-audit
 ```
 使用/code-audit deep 对这个项目进行安全审计，并形成完整的审计报告。
 ```
- 
-### 3. bento html PPT
+
+### 3. MCP ssh-tmux 用于ssh连接到其他主机操作
+
+## 安装方法
+
+Claude Code 中执行下面的命令会安装mcp-ssh-tmux
+```bash
+ https://github.com/devnullvoid/mcp-ssh-tmux install
+```然后退出Claude Code并运行
+```bash
+claude mcp add --transport stdio ssh-tmux -- mcp-ssh-tmux
+```
+
+### 4. bento html PPT
 
 bento 是一个单一文件的用于演示的 html 文件，页面部分是json 格式，方便AI和人编辑。
 
