@@ -26,15 +26,19 @@ git clone https://github.com/3stoneBrother/code-audit
 
 ### 3. MCP ssh-tmux 用于ssh连接到其他主机操作
 
-## 安装方法
+#### 安装方法
 
 Claude Code 中执行下面的命令会安装mcp-ssh-tmux
 ```bash
  https://github.com/devnullvoid/mcp-ssh-tmux install
-```然后退出Claude Code并运行
-```bash
-claude mcp add --transport stdio ssh-tmux -- mcp-ssh-tmux
-```
+```然后按照Claude Code给的指令执行一下，启用MCP ssh-tmux
+
+#### 使用方法
+Claude Code 中输入`使用 ssh-tmux 登录 user@x.x.x.x`
+
+如果想观察Claude Code在做什么，可以另开一个终端，输入
+`tmux -L mcp-ssh a`连接上去。
+
 
 ### 4. bento html PPT
 
